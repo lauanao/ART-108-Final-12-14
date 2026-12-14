@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parasite (2019) | Lauana Oliveira</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="project-page movie-project">
+  <main class="project-showcase">
+    <header class="project-header">
+      <p class="project-eyebrow">Project 03 • Alternative Theatrical Poster</p>
+      <h1>Parasite (2019)</h1>
+    </header>
+
+    <section class="project-grid" aria-label="Revised Parasite movie poster showcase">
+      <article class="project-artifact">
+        <button class="artifact-button" type="button" aria-label="Open movie poster in a larger view">
+          <img src="./images/movie-poster-revised2.png" alt="Revised alternative theatrical poster for Parasite">
+        </button>
+        <p class="artifact-caption">Revised Alternative Movie Poster for Bong Joon-ho’s Parasite. Updated with my Personal Brand Palette and Typography.</p>
+      </article>
+
+      <article class="project-artifact project-artifact--original">
+        <img src="./images/movie-poster-original.png" alt="Original alternative theatrical poster for Parasite">
+        <p class="artifact-caption">Original Alternative Movie Poster for Bong Joon-ho’s Parasite.</p>
+      </article>
+
+      <div class="project-narrative">
+        <article class="narrative-card">
+          <h2>About This Piece &amp; Elements/Principles of Design</h2>
+          <p>Designed as an alternative theatrical poster for Bong Joon-ho’s dark comedy and social thriller Parasite, this piece uses specific elements and principles of design to pull viewers into the film's central conflict without relying on standard Hollywood cast collages. Compositional asymmetrical balance and a strong central leading line—the vertical road dividing crowded, weathered rooftops on the left from a spacious, sunlit estate with a swimming pool on the right—immediately communicate class stratification. Layered over this split environment, descending blood drips establish psychological tension, while a foreground cutout of a main character blowing on a peach introduces an iconic symbolic prop and anchors visual hierarchy from top to bottom.</p>
+        </article>
+
+        <article class="narrative-card">
+          <h2>Creative Decisions &amp; Brand Revision Process</h2>
+          <p>When revising this poster to align with my personal brand, I took a selective approach that respects the film's thriller genre while weaving in my brand's signature colors, typography, and identity. I shifted the blood-drip overlay from bright crimson to my brand's Burgundy / Wine Ink (#7A1F3D), maintaining dramatic intensity while unifying the color palette with my other portfolio pieces. Typographically, I intentionally preserved Kugelkopf for the main PARASITE title because its tall, narrow, slightly unsettling letterforms best serve the suspenseful tone, while updating the bottom billing block (A FILM BY BONG JOON HO and release details) to my brand's DM Sans for clean, modern legibility.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <dialog class="artifact-lightbox" aria-label="Expanded movie poster preview">
+    <button class="lightbox-close" type="button" aria-label="Close expanded preview">&times;</button>
+    <img src="./images/movie-poster-revised.png" alt="Expanded revised Parasite movie poster">
+  </dialog>
+
+  <script>
+    var artifactButton = document.querySelector(".artifact-button");
+    var lightbox = document.querySelector(".artifact-lightbox");
+    var closeButton = document.querySelector(".lightbox-close");
+
+    artifactButton.addEventListener("click", function () {
+      lightbox.showModal();
+    });
+
+    closeButton.addEventListener("click", function () {
+      lightbox.close();
+    });
+
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) {
+        lightbox.close();
+      }
+    });
+  </script>
+</body>
+</html>

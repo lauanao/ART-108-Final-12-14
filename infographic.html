@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bauhaus Movement | Lauana Oliveira</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="project-page">
+  <main class="project-showcase">
+    <header class="project-header">
+      <p class="project-eyebrow">Project 01 • Historical Graphic Design</p>
+      <h1>The Bauhaus Movement (1919–1933)</h1>
+    </header>
+
+    <section class="project-grid" aria-label="Revised Bauhaus infographic showcase">
+      <article class="project-artifact">
+        <button class="artifact-button" type="button" aria-label="Open infographic in a larger view">
+          <img src="./images/infographic-revised2.png" alt="Revised Bauhaus infographic">
+        </button>
+        <p class="artifact-caption">Revised Bauhaus Infographic. Updated with my Personal Brand Palette and Typography.</p>
+      </article>
+
+      <article class="project-artifact project-artifact--original">
+        <img src="./images/infographic-original.png" alt="Original Bauhaus infographic">
+        <p class="artifact-caption">Original Bauhaus Infographic.
+
+        </p>
+      </article>
+
+      <div class="project-narrative">
+        <article class="narrative-card">
+          <h2>About This Piece &amp; Why the Bauhaus Matters</h2>
+          <p>This infographic explores the Bauhaus movement (1919–1933) and the work of Herbert Bayer, tracing how the school transformed modern design by uniting fine art, craft, and industrial mass production. I chose to highlight this historical period because its core philosophy—that form follows function and that structural typography can communicate clearly without decorative clutter—shapes nearly every modern interface, object, and layout we interact with today. Rather than relying on a pre-made template, I built the original piece from scratch on a strict 3-column modular grid using heavy dividing rules, geometric badges (circle, square, and triangle), a 45-degree diagonal header banner for visual energy, and clean cutouts of Marcel Breuer’s cantilevered tubular steel chair and Marianne Brandt’s bedside lamp.</p>
+        </article>
+
+        <article class="narrative-card">
+          <h2>Creative Decisions &amp; Brand Revision Process</h2>
+          <p>To integrate this historical study into my personal portfolio, I revised the original primary-color Bauhaus palette, typography, and copy to reflect both my personal brand identity and instructor feedback. I expanded the opening introduction to provide deeper historical context on Walter Gropius founding the school in post-WWI Weimar to rebuild society through democratic, functional design. Visually, I shifted the canvas to my brand's warm alabaster cream (#FAF7F2), replaced the original primary red, blue, and yellow with my brand's burgundy wine (#7A1F3D), deep judicial navy (#1B365D), and golden sun amber (#F2B705), and updated the section headings to Playfair Display paired with clean DM Sans body copy. Finally, I added an image of Herbert Bayer in the upper-right negative space, balancing the diagonal banner.</p>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <dialog class="artifact-lightbox" aria-label="Expanded infographic preview">
+    <button class="lightbox-close" type="button" aria-label="Close expanded preview">&times;</button>
+    <img src="./images/infographic-revised.png" alt="Expanded revised Bauhaus infographic">
+  </dialog>
+
+  <script>
+    var artifactButton = document.querySelector(".artifact-button");
+    var lightbox = document.querySelector(".artifact-lightbox");
+    var closeButton = document.querySelector(".lightbox-close");
+
+    artifactButton.addEventListener("click", function () {
+      lightbox.showModal();
+    });
+
+    closeButton.addEventListener("click", function () {
+      lightbox.close();
+    });
+
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) {
+        lightbox.close();
+      }
+    });
+  </script>
+</body>
+</html>

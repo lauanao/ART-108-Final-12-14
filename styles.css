@@ -1137,6 +1137,13 @@ footer p {
   line-height: 1.65;
 }
 
+
+.connect-button--instagram {
+  background: var(--blush);
+  border-color: var(--blush);
+  color: var(--ink);
+}
+
 @media (max-width: 820px) {
   .brand-intro-grid,
   .brand-logo-grid,
